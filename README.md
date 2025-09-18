@@ -1,4 +1,6 @@
-# chandigarhuniversity-demo
-This is my first Git Repository.
-<br>
-Author - Nisha Kumari
+#include<iostream>
+int main{
+cout<<"nisha kumari"<<endl;
+returm 0;
+}
+
